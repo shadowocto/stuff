@@ -1,0 +1,289 @@
+{
+  "General": [
+    {
+      "name": "Windows 10 LTSC 2021",
+      "link": "https://massgrave.dev/windows_ltsc_links",
+      "icon": "windows",
+      "comment": "via massgrave.dev"
+    },
+    {
+      "name": "Microsoft Activation Scripts",
+      "link": "https://massgrave.dev",
+      "icon": "massgrave"
+    },
+    {
+      "name": "Helium",
+      "link": "https://helium.computer",
+      "icon": "helium",
+      "comment": "Chromium"
+    },
+    {
+      "name": "LibreWolf",
+      "link": "https://librewolf.net",
+      "icon": "librewolf",
+      "comment": "Firefox"
+    },
+    {
+      "name": "Everything",
+      "link": "https://www.voidtools.com/everything-1.5",
+      "icon": "everything",
+      "comment": "Alpha build"
+    },
+    {
+      "name": "VLC Media Player",
+      "link": "https://www.videolan.org/vlc",
+      "icon": "vlc"
+    },
+    {
+      "name": "ShareX",
+      "link": "https://getsharex.com",
+      "icon": "sharex"
+    },
+    {
+      "name": "7-Zip",
+      "link": "https://7-zip.org/download.html",
+      "icon": "7zip"
+    },
+    {
+      "name": "Winaero Tweaker",
+      "link": "https://winaerotweaker.com",
+      "icon": "winaerotweaker"
+    },
+    {
+      "name": "Mullvad VPN",
+      "link": "https://mullvad.net",
+      "icon": "mullvad"
+    },
+    {
+      "name": "Mysterium VPN",
+      "link": "https://mysteriumvpn.com",
+      "icon": "mysterium"
+    }
+  ],
+  "Creative Tools": [
+    {
+      "name": "DaVinci Resolve",
+      "link": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "icon": "resolve"
+    },
+    {
+      "name": "Paint.NET",
+      "link": "https://www.dotpdn.com/downloads/pdn.html",
+      "icon": "paintnet"
+    },
+    {
+      "name": "Figma",
+      "link": "https://www.figma.com",
+      "icon": "figma"
+    },
+    {
+      "name": "OBS Studio",
+      "link": "https://obsproject.com",
+      "icon": "obs"
+    },
+    {
+      "name": "Audacity",
+      "link": "https://www.audacityteam.org",
+      "icon": "audacity"
+    },
+    {
+      "name": "Shutter Encoder",
+      "link": "https://www.shutterencoder.com",
+      "icon": "shutterencoder"
+    },
+    {
+      "name": "Moon Animator 2",
+      "icon": "moonanimator",
+      "sublinks": [
+        {
+          "name": "Roblox Creator Hub",
+          "link": "https://create.roblox.com/store/asset/4725618216/Moon-Animator-2",
+          "icon": "robloxstudio",
+          "comment": "Purchase legitimately"
+        },
+        {
+          "name": "GitHub Repository",
+          "link": "https://github.com/zildjibian-v2/moon-animator",
+          "icon": "github",
+          "comment": "Cracked version"
+        }
+      ]
+    },
+    {
+      "name": "Blender",
+      "link": "https://www.blender.org",
+      "icon": "blender"
+    },
+    {
+      "name": "Cobalt Instances",
+      "icon": "cobalt",
+      "sublinks": [
+        {
+          "name": "cobalt.tools",
+          "link": "https://cobalt.tools",
+          "icon": "cobalt"
+        },
+        {
+          "name": "cobalt.meowing.de",
+          "link": "https://cobalt.meowing.de",
+          "icon": "cobalt",
+          "comment": "YouTube supported"
+        }
+      ]
+    }
+  ],
+  "Programming": [
+    {
+      "name": "VSCodium",
+      "link": "https://vscodium.com",
+      "icon": "vscodium"
+    },
+    {
+      "name": "GitHub Desktop",
+      "link": "https://desktop.github.com/download",
+      "icon": "githubdesktop"
+    },
+    {
+      "name": "MobaXterm",
+      "link": "https://mobaxterm.mobatek.net",
+      "icon": "mobaxterm"
+    },
+    {
+      "name": "Resource Hacker",
+      "link": "https://www.angusj.com/resourcehacker",
+      "icon": "resourcehacker"
+    },
+    {
+      "name": "slicer",
+      "link": "https://slicer.run",
+      "icon": "slicer"
+    },
+    {
+      "name": "JetBrains IDEs",
+      "icon": "jetbrains",
+      "sublinks": [
+        {
+          "name": "IntelliJ",
+          "link": "https://www.jetbrains.com/idea",
+          "icon": "intellij",
+          "comment": "Java"
+        },
+        {
+          "name": "PyCharm",
+          "link": "https://www.jetbrains.com/pycharm",
+          "icon": "pycharm",
+          "comment": "Python"
+        },
+        {
+          "name": "WebStorm",
+          "link": "https://www.jetbrains.com/webstorm",
+          "icon": "webstorm",
+          "comment": "Web"
+        },
+        {
+          "name": "RustRover",
+          "link": "https://www.jetbrains.com/rust",
+          "icon": "rustrover",
+          "comment": "Rust"
+        },
+        {
+          "name": "GoLand",
+          "link": "https://www.jetbrains.com/go",
+          "icon": "goland",
+          "comment": "Golang"
+        }
+      ]
+    },
+    {
+      "name": "Ubuntu Server",
+      "link": "https://ubuntu.com/download/server",
+      "icon": "ubuntu"
+    },
+    {
+      "name": "Dokploy",
+      "link": "https://dokploy.com",
+      "icon": "dokploy"
+    }
+  ],
+  "Media": [
+    {
+      "name": "fmhy",
+      "link": "https://fmhy.net",
+      "icon": "fmhy"
+    },
+    {
+      "name": "a.111477.xyz",
+      "link": "https://a.111477.xyz",
+      "icon": "generic"
+    },
+    {
+      "name": "EverythingMoe",
+      "link": "https://everythingmoe.com",
+      "icon": "everythingmoe"
+    },
+    {
+      "name": "1337x",
+      "link": "https://1337x.to",
+      "icon": "1337x"
+    },
+    {
+      "name": "qBittorrent",
+      "link": "https://www.qbittorrent.org",
+      "icon": "qbittorrent"
+    },
+    {
+      "name": "Jellyfin",
+      "icon": "jellyfin",
+      "sublinks": [
+        {
+          "name": "Server",
+          "link": "https://jellyfin.org/downloads/server",
+          "icon": "jellyfin"
+        },
+        {
+          "name": "Swiftwin",
+          "link": "https://apps.apple.com/us/app/swiftfin/id1604098728",
+          "icon": "swiftfin",
+          "comment": "iOS Client"
+        }
+      ]
+    },
+    {
+      "name": "Immich",
+      "link": "https://immich.app",
+      "icon": "immich"
+    },
+    {
+      "name": "SoundCloud",
+      "link": "https://soundcloud.com",
+      "icon": "soundcloud"
+    }
+  ],
+  "Extensions": [
+    {
+      "name": "uBlock Origin",
+      "link": "https://github.com/gorhill/uBlock",
+      "icon": "ublockorigin"
+    },
+    {
+      "name": "SponsorBlock",
+      "link": "https://sponsor.ajay.app",
+      "icon": "sponsorblock"
+    },
+    {
+      "name": "Return YouTube Dislike",
+      "link": "https://www.returnyoutubedislike.com",
+      "icon": "returnyoutubedislike"
+    },
+    {
+      "name": "RoPro",
+      "link": "https://ropro.io",
+      "icon": "ropro"
+    },
+    {
+      "name": "Scratch Addons",
+      "link": "https://scratchaddons.com",
+      "icon": "scratchaddons"
+    }
+  ]
+}

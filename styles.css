@@ -1,0 +1,109 @@
+html, body {
+    font-family: Tahoma, Arial, Helvetica, sans-serif;
+    background: #191919;
+    color: white;
+}
+
+.center {
+    transform: translateX(-50%);
+    text-align: center;
+    height: max-content;
+    position: absolute;
+    max-width: 500px;
+    font-size: 0.9em;
+    width: 90%;
+    left: 50%;
+    top: 15px;
+}
+
+#logo {
+    user-select: none;
+    height: 110px;
+}
+
+#logo img {
+    transform: translateX(-50%);
+    image-rendering: pixelated;
+    position: absolute;
+    left: 50%;
+}
+
+p {
+    font-style: italic;
+    color: #999;
+}
+
+.section {
+    flex-direction: column;
+    margin-bottom: 10px;
+    text-align: left;
+    display: flex;
+    width: 100%;
+    gap: 3px;
+}
+
+.section b {
+    border: 1px solid rgb(255 255 255 / 0.05);
+    background: rgb(255 255 255 / 0.05);
+    padding: 5px 8px;
+}
+
+.section a, .section .expand-link {
+    transition:
+        color 0.3s ease-out,
+        background-color 0.3s ease-out;
+
+    border: 1px solid rgb(255 255 255 / 0.02);
+    background: rgb(255 255 255 / 0.01);
+    color: rgb(255 255 255 / 0.7);
+    text-decoration: none;
+    padding: 2px 5px;
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+.section a {
+    display: flex;
+    gap: 5px;
+}
+
+.section a img, .section .expand-link img {
+    position: relative;
+    user-select: none;
+    height: 15px;
+    top: 2px;
+}
+
+.section a img {
+    top: 1px;
+}
+
+.section .expand-link img {
+    margin-right: 5px;
+}
+
+.section .expand {
+    margin: 6px 0 3px 0;
+}
+
+.section .expand img {
+    margin-right: 0;
+}
+
+.section .expand a {
+    border: 1px solid rgb(255 255 255 / 0.01);
+    background: rgb(0 0 0 / 0.18);
+}
+
+.section a:hover, .section .expand-link:hover {
+    background: rgb(255 255 255 / 0.05);
+    color: white;
+}
+
+.section p {
+    margin: 0;
+}
+
+.section .expand a img {
+    top: 0;
+}
